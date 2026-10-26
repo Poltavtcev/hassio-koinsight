@@ -2,6 +2,10 @@
 
 All notable changes to the OpenOMS add-on are documented here.
 
+## 0.1.3
+
+- Bump version to trigger Home Assistant update and refresh upstream images.
+
 ## 0.1.1
 
 - Add `registration_mode` option (`open` / `invite` / `closed`) exposed through

@@ -2,6 +2,10 @@
 
 # Changelog
 
+## [1.3.10] - 2026-10-26
+
+- Bump version to refresh base image and trigger Home Assistant update.
+
 ## [1.3.5] - 2026-06-29
 
 - **Remove `build.yaml`** — deprecated on Supervisor 2026.04+. It was still injecting `--build-arg BUILD_FROM=ghcr.io/maziggy/bambuddy:latest` on Rebuild (stale/wrong), overriding the fork even when `config.yaml` already showed 1.3.x. Base image is only the Dockerfile `FROM` line now.

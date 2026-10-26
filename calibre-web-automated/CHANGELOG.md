@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.10] - 2026-10-26
+
+- Bump version to trigger Home Assistant update and refresh upstream image.
+
 ## [1.0.3] - 2026-05-16
 
 - Fix restart loop: stop using rm on `/config` and `/calibre-library` Docker volume mount points.
