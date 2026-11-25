@@ -2,6 +2,10 @@
 
 # Changelog
 
+## [1.3.11] - 2026-11-25
+
+- Bump version to refresh base image and trigger Home Assistant update for upstream BamBuddy v1.3.2 (Bambu Cloud profile presets fix, printer maintenance logs, MQTT status improvements, label fixes).
+
 ## [1.3.10] - 2026-10-26
 
 - Bump version to refresh base image and trigger Home Assistant update.
