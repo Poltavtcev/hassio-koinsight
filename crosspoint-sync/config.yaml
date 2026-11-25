@@ -1,0 +1,35 @@
+# https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
+name: CrossPoint Sync
+version: "0.3.0"
+slug: crosspoint-sync
+description: >-
+  Self-hosted reading progress sync, stats and highlights for any KOSync-compatible e-reader
+  (CrossPoint, KOReader).
+url: "https://github.com/Poltavtcev/hassio-koinsight"
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+init: false
+map:
+  - addon_config:rw
+  - share:rw
+options:
+  registration_disabled: false
+  token_enc_key: ""
+  allow_http_localhost: true
+  trust_proxy: false
+  google_books_api_key: ""
+schema:
+  registration_disabled: bool
+  token_enc_key: str?
+  allow_http_localhost: bool
+  trust_proxy: bool
+  google_books_api_key: str?
+ports:
+  8080/tcp: 8080
+ports_description:
+  8080/tcp: "Web UI and KOSync API"
+webui: http://[HOST]:[PORT:8080]
+watchdog: http://[HOST]:[PORT:8080]/healthz

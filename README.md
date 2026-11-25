@@ -1,13 +1,14 @@
-# KoInsight, BamBuddy, Calibre-Web, OpenOMS & Linki — Home Assistant Add-ons
+# CrossPoint Sync, KoInsight, BamBuddy, Calibre-Web, OpenOMS & Linki — Home Assistant Add-ons
 
 [![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A//github.com/Poltavtcev/hassio-koinsight)
 
 ## About
 
-This repository bundles **five** optional Home Assistant add-ons:
+This repository bundles optional Home Assistant add-ons:
 
 | Add-on | Upstream | What it does |
 |--------|----------|----------------|
+| **[CrossPoint Sync](./crosspoint-sync/)** | [CrossPoint Sync](https://github.com/crosspoint-reader/crosspoint-sync) | Self-hosted reading progress sync, stats and highlights for **CrossPoint** and **KOReader** |
 | **[KoInsight](./koinsight/)** | [KoInsight](https://github.com/GeorgeSG/KoInsight) | Web dashboard for **KOReader** reading statistics and sync |
 | **[BamBuddy](./bambuddy/)** | [BamBuddy](https://github.com/maziggy/bambuddy) | **Bambu Lab** print archive, management, and virtual printer (LAN) |
 | **[Calibre-Web Automated](./calibre-web-automated/)** | [Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) | **Calibre** library web UI with automatic book ingest |

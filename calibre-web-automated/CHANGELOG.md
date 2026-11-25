@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.11] - 2026-11-25
+
+- Automated update to upstream release v4.0.8 (Version 4.0.8 - Kobo First Sync Fixed 📲, Books Waiting in Ingest Now Imported at Startup 📥, Correct "Date Added" Times 🕒, No More Root-Owned Files 🔐, Less Background Load ⚡ and more!).
+
+
 ## [1.0.10] - 2026-10-26
 
 - Bump version to trigger Home Assistant update and refresh upstream image.

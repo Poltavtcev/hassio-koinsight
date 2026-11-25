@@ -1,0 +1,18 @@
+configuration:
+  registration_disabled:
+    name: Disable Registration
+    description: Lock down the instance after creating your account(s).
+  token_enc_key:
+    name: Token Encryption Key
+    description: 64 hex characters or 32-char passphrase to encrypt external connector credentials.
+  allow_http_localhost:
+    name: Allow HTTP Localhost
+    description: Allow connector credentials over local HTTP for testing.
+  trust_proxy:
+    name: Trust Reverse Proxy
+    description: Set to true if behind an HTTPS reverse proxy (e.g. Nginx, Cloudflare).
+  google_books_api_key:
+    name: Google Books API Key
+    description: Optional API key for Google Books fallback metadata.
+network:
+  8080/tcp: Web UI and KOSync API
