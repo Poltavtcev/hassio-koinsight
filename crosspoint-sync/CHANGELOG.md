@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.4.0] - 2026-12-03
+
+- Automated update to upstream release v0.4.0 (CrossPoint Sync server 0.4.0).
+
+
 ## [0.3.0] - 2026-11-25
 
 - Initial release of CrossPoint Sync add-on for Home Assistant OS.
