@@ -2,7 +2,7 @@
 #
 # Upstream: https://github.com/crosspoint-reader/crosspoint-sync
 # Image publishes linux/amd64 + linux/arm64 (matches HA aarch64 / amd64).
-ARG CROSSPOINT_SYNC_VERSION=0.4.0
+ARG CROSSPOINT_SYNC_VERSION=0.5.1
 
 FROM ghcr.io/crosspoint-reader/crosspoint-sync:${CROSSPOINT_SYNC_VERSION}
 

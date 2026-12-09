@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.5.1] - 2026-12-09
+
+- Automated update to upstream release v0.5.1 (CrossPoint Sync server 0.5.1).
+
+
 ## [0.4.0] - 2026-12-03
 
 - Automated update to upstream release v0.4.0 (CrossPoint Sync server 0.4.0).
