@@ -2,6 +2,11 @@
 
 # Changelog
 
+## [1.3.12] - 2026-12-11
+
+- Automated update to upstream release v1.4.0 (v1.4.0).
+
+
 ## [1.3.11] - 2026-11-25
 
 - Bump version to refresh base image and trigger Home Assistant update for upstream BamBuddy v1.3.2 (Bambu Cloud profile presets fix, printer maintenance logs, MQTT status improvements, label fixes).
