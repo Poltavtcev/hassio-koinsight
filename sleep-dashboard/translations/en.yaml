@@ -1,0 +1,12 @@
+configuration:
+  sdash_key:
+    name: Secret Key (SDASH_KEY)
+    description: Secret key sent by the CrossPoint plugin with every request (at least 12 characters).
+  sdash_weather_ttl:
+    name: Weather Cache TTL
+    description: Seconds between weather forecast refreshes (minimum 600).
+  sdash_log:
+    name: Log Level
+    description: Server logging verbosity.
+network:
+  8787/tcp: Sleep Dashboard API

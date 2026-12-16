@@ -29,6 +29,12 @@ if GITHUB_TOKEN:
 
 # Map add-on folder -> upstream GitHub repo and version parsing config
 ADDONS = {
+    "sleep-dashboard": {
+        "repo": "Okalash/sleep-dashboard",
+        "tag_prefix": "v",
+        "dockerfile_arg": "SLEEP_DASHBOARD_VERSION",
+        "name": "Sleep Dashboard"
+    },
     "crosspoint-sync": {
         "repo": "crosspoint-reader/crosspoint-sync",
         "tag_prefix": "v",
@@ -171,8 +177,8 @@ def main():
         # but if upstream releases a new tag, we want to know.
         print(f"[{folder}] Current: {curr_ver} | Upstream latest: {upstream_ver} ({rel['tag']})")
 
-        # For crosspoint-sync or add-ons where add-on version tracks upstream:
-        if folder in ["crosspoint-sync", "openoms"]:
+        # For crosspoint-sync, sleep-dashboard or add-ons where add-on version tracks upstream:
+        if folder in ["crosspoint-sync", "openoms", "sleep-dashboard"]:
             if is_newer_version(upstream_ver, curr_ver):
                 print(f"==> Updating {folder} to {upstream_ver}...")
                 update_config_yaml(addon_dir, upstream_ver)

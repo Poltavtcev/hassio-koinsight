@@ -1,0 +1,25 @@
+# https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
+name: Sleep Dashboard
+version: "0.1.1"
+slug: sleep-dashboard
+description: >-
+  Weather, calendar and reading progress server for the CrossPoint e-reader sleep screen (Xteink X4/X3).
+url: "https://github.com/Poltavtcev/hassio-koinsight"
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+init: false
+options:
+  sdash_key: ""
+  sdash_weather_ttl: 1800
+  sdash_log: "INFO"
+schema:
+  sdash_key: str
+  sdash_weather_ttl: int(600,)
+  sdash_log: list(DEBUG|INFO|WARNING|ERROR)
+ports:
+  8787/tcp: 8787
+ports_description:
+  8787/tcp: "Sleep Dashboard API"
