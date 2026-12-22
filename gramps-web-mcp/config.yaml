@@ -1,6 +1,6 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
 name: Gramps Web MCP
-version: "2.12.1"
+version: "3.0.0"
 slug: gramps-web-mcp
 description: >-
   MCP server for Gramps Web. Gives AI agents structured, tool-based access to family trees through the Model Context Protocol.

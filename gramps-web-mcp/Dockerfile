@@ -1,4 +1,4 @@
-ARG GRAMPS_MCP_VERSION=2.12.1
+ARG GRAMPS_MCP_VERSION=3.0.0
 
 FROM ghcr.io/scormave/gramps-web-mcp:${GRAMPS_MCP_VERSION} AS upstream
 
