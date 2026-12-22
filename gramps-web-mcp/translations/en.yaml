@@ -1,0 +1,30 @@
+configuration:
+  gramps_api_url:
+    name: Gramps Web API URL
+    description: Base URL of your Gramps Web instance (e.g. https://gramps.example.com or http://192.168.1.100:5055).
+  gramps_tree_id:
+    name: Gramps Tree ID
+    description: Tree ID from Gramps Web (Settings > System Information).
+  gramps_username:
+    name: Username
+    description: Gramps Web username (if not using a refresh token).
+  gramps_password:
+    name: Password
+    description: Gramps Web password.
+  gramps_refresh_token:
+    name: Refresh Token
+    description: Optional Gramps Web refresh token instead of username/password.
+  gramps_read_only:
+    name: Read-Only Mode
+    description: Prevent AI agents from modifying the family tree.
+  mcp_api_key:
+    name: MCP API Key
+    description: Optional bearer key to protect the MCP endpoint (recommended if exposed).
+  mcp_stateless:
+    name: Stateless HTTP
+    description: Keep enabled for standard HTTP MCP clients.
+  gramps_log_level:
+    name: Log Level
+    description: Server logging verbosity.
+network:
+  8084/tcp: Gramps Web MCP HTTP endpoint (/mcp)

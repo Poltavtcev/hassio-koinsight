@@ -1,0 +1,38 @@
+# https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
+name: Gramps Web MCP
+version: "2.12.1"
+slug: gramps-web-mcp
+description: >-
+  MCP server for Gramps Web. Gives AI agents structured, tool-based access to family trees through the Model Context Protocol.
+url: "https://github.com/Poltavtcev/hassio-koinsight"
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+init: false
+options:
+  gramps_api_url: "http://192.168.1.100:5055"
+  gramps_tree_id: ""
+  gramps_username: ""
+  gramps_password: ""
+  gramps_refresh_token: ""
+  gramps_read_only: false
+  mcp_api_key: ""
+  mcp_stateless: true
+  gramps_log_level: "Information"
+schema:
+  gramps_api_url: str
+  gramps_tree_id: str
+  gramps_username: str?
+  gramps_password: password?
+  gramps_refresh_token: password?
+  gramps_read_only: bool
+  mcp_api_key: password?
+  mcp_stateless: bool
+  gramps_log_level: list(Trace|Debug|Information|Warning|Error)
+ports:
+  8084/tcp: 8084
+ports_description:
+  8084/tcp: "Gramps Web MCP HTTP endpoint (/mcp)"
+watchdog: http://[HOST]:[PORT:8084]/health

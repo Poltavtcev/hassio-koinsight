@@ -29,6 +29,12 @@ if GITHUB_TOKEN:
 
 # Map add-on folder -> upstream GitHub repo and version parsing config
 ADDONS = {
+    "gramps-web-mcp": {
+        "repo": "Scormave/gramps-web-mcp",
+        "tag_prefix": "v",
+        "dockerfile_arg": "GRAMPS_MCP_VERSION",
+        "name": "Gramps Web MCP"
+    },
     "sleep-dashboard": {
         "repo": "Okalash/sleep-dashboard",
         "tag_prefix": "v",
@@ -177,8 +183,8 @@ def main():
         # but if upstream releases a new tag, we want to know.
         print(f"[{folder}] Current: {curr_ver} | Upstream latest: {upstream_ver} ({rel['tag']})")
 
-        # For crosspoint-sync, sleep-dashboard or add-ons where add-on version tracks upstream:
-        if folder in ["crosspoint-sync", "openoms", "sleep-dashboard"]:
+        # For crosspoint-sync, sleep-dashboard, gramps-web-mcp or add-ons where add-on version tracks upstream:
+        if folder in ["crosspoint-sync", "openoms", "sleep-dashboard", "gramps-web-mcp"]:
             if is_newer_version(upstream_ver, curr_ver):
                 print(f"==> Updating {folder} to {upstream_ver}...")
                 update_config_yaml(addon_dir, upstream_ver)
