@@ -2,6 +2,11 @@
 
 # Changelog
 
+## [1.3.14] - 2026-12-24
+
+- Automated update to upstream release v1.4.1 (v.1.4.1).
+
+
 ## [1.3.13] - 2026-12-23
 
 - Automated update to upstream release v.1.4.1 (v.1.4.1).
